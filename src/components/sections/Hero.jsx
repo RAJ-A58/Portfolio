@@ -122,10 +122,11 @@ export default function Hero({ shaderPaused }) {
                   href={heroData.ctas.resume.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl px-4 py-3 font-mono text-xs tracking-wider text-[#a89f96] uppercase transition-colors hover:text-[#f3d19c]"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#f5f0eb]/12 bg-[#14110f]/65 px-4 py-3 font-mono text-xs tracking-wider text-[#f5f0eb] uppercase backdrop-blur-md transition-colors hover:border-[#e59a42]/50 hover:text-[#f3d19c]"
                 >
                   <FileText className="h-3.5 w-3.5 text-[#e59a42]" />
                   <span>{heroData.ctas.resume.label}</span>
+                  <ArrowUpRight className="h-3.5 w-3.5 text-[#a89f96]" />
                 </a>
               ) : (
                 <span

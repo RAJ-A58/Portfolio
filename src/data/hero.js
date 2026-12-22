@@ -16,8 +16,10 @@ export const heroData = {
   ctas: {
     primary: { label: 'Explore Systems & Work', href: '#projects' },
     secondary: { label: 'Get in Touch', href: '#contact' },
-    // Replace empty string with your Overleaf / Google Drive Resume PDF URL when ready
-    resume: { label: 'Resume / CV', href: '' },
+    resume: {
+      label: 'Resume / CV',
+      href: 'https://drive.google.com/file/d/1d71V_rZUBI2MuHhu0q4S1NVfcmOkcG04/view?usp=drive_link',
+    },
   },
   socials: [
     { id: 'github', label: 'GitHub', handle: '@RAJ-A58', href: 'https://github.com/RAJ-A58' },
