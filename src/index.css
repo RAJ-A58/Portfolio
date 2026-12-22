@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-obsidian: #090807;
+  --color-obsidian-elevated: #12100e;
+  --color-obsidian-card: #171412;
+  --color-copper: #c26a3d;
+  --color-amber-burnished: #e59a42;
+  --color-champagne: #f3d19c;
+  --color-ivory: #f5f0eb;
+  --color-sand: #a89f96;
+  --color-bronze-muted: #6f655d;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #090807;
+  --bg-surface: rgba(20, 17, 15, 0.72);
+  --border-warm: rgba(229, 154, 66, 0.16);
+  --border-subtle: rgba(245, 240, 235, 0.08);
+  --accent-copper: #c26a3d;
+  --accent-amber: #e59a42;
+  --accent-champagne: #f3d19c;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: #f5f0eb;
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-obsidian);
+  overflow-x: hidden;
+}
+
+/* Custom warm obsidian scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090807;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2420;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c26a3d;
+}
+
+/* Editorial hairlines & tactile card surface */
+.obsidian-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(26, 22, 19, 0.82) 0%,
+    rgba(13, 11, 10, 0.88) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(245, 240, 235, 0.09);
+  box-shadow:
+    0 24px 60px -18px rgba(0, 0, 0, 0.75),
+    inset 0 1px 0 rgba(243, 209, 156, 0.08);
+}
+
+.copper-gradient-text {
+  background: linear-gradient(125deg, #f3d19c 0%, #e59a42 42%, #c26a3d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Tactile micro-noise overlay for non-WebGL surfaces */
+.tactile-grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0.035;
+  background-image: radial-gradient(rgba(243, 209, 156, 0.65) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+@keyframes subtleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-subtle-float {
+  animation: subtleFloat 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-subtle-float {
+    animation: none;
+  }
+}
