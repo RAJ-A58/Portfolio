@@ -2,39 +2,70 @@ export const heroData = {
   eyebrow: '01 // INTRODUCTION',
   availability: {
     active: true,
-    status: '[Availability — e.g. Open to SWE & Research Roles]',
-    tag: "[Cohort / Base — e.g. Class of '28]",
+    status: 'Open to Quant Dev, Low-Latency C++ & FinTech Roles',
+    tag: 'VNIT Nagpur · Remote & Relocation',
   },
-  name: '[Your Name]',
-  role: '[Primary Role — e.g. Systems, Compilers & Applied ML]',
+  name: 'Raj Patil',
+  role: 'Quantitative Developer & Low-Latency Systems Engineer (C++20)',
   headline: {
-    prefix: 'Crafting',
-    italicAccent: 'Resilient',
-    suffix: 'Systems & Interfaces',
+    prefix: 'Engineering',
+    italicAccent: 'Low-Latency',
+    suffix: 'Quant & C++ Systems',
   },
-  bio: '[Short 2-3 sentence introduction: highlight what you build, your technical focus areas, and the kind of engineering or research problems you love solving.]',
+  bio: '3rd-year CS & Engineering undergrad at VNIT Nagpur, QuantLib open-source contributor, and former IIT Bombay research intern. I build low-latency trading infrastructure, quantitative pricing engines, and fault-tolerant fintech systems in modern C++20 and Python.',
   ctas: {
-    primary: { label: 'View Selected Work', href: '#projects' },
-    secondary: { label: 'Start a Conversation', href: '#contact' },
-    resume: { label: 'Resume / CV', href: '#resume' },
+    primary: { label: 'Explore Systems & Work', href: '#projects' },
+    secondary: { label: 'Get in Touch', href: '#contact' },
+    // Replace empty string with your Overleaf / Google Drive Resume PDF URL when ready
+    resume: { label: 'Resume / CV', href: '' },
   },
   socials: [
-    { id: 'github', label: 'GitHub', handle: '[github.com/username]', href: 'https://github.com' },
-    { id: 'linkedin', label: 'LinkedIn', handle: '[linkedin.com/in/username]', href: 'https://linkedin.com' },
-    { id: 'email', label: 'Email', handle: '[you@example.com]', href: 'mailto:you@example.com' },
+    { id: 'github', label: 'GitHub', handle: '@RAJ-A58', href: 'https://github.com/RAJ-A58' },
+    { id: 'linkedin', label: 'LinkedIn', handle: '/in/rajlalitpatil', href: 'https://linkedin.com/in/rajlalitpatil' },
+    { id: 'codolio', label: 'Codolio', handle: 'RAJ-A58', href: 'https://codolio.com/profile/RAJ-A58' },
+    { id: 'codeforces', label: 'Codeforces', handle: 'SobelFilter', href: 'https://codeforces.com/profile/SobelFilter' },
+    { id: 'medium', label: 'Medium', handle: '@thesobelfilter', href: 'https://medium.com/@thesobelfilter' },
+    { id: 'email', label: 'Email', handle: 'rajlpwork18@gmail.com', href: 'mailto:rajlpwork18@gmail.com' },
   ],
   focalCard: {
-    badge: 'SYSTEMS DOSSIER // 2026',
-    coordinates: '[City, Country]',
+    badge: 'QUANT & SYSTEMS DOSSIER',
+    coordinates: 'Nagpur, India · VNIT Nagpur (Open to Remote & Relocation)',
     focusAreas: [
-      '[Focus Pillar 01 — e.g. Compilers & Analysis]',
-      '[Focus Pillar 02 — e.g. Applied ML & Vision]',
-      '[Focus Pillar 03 — e.g. Interactive WebGL]',
+      {
+        title: 'Quantitative Finance & Pricing Systems',
+        detail:
+          'Yield-curve exponential spline fitting, overnight coupon pricing optimizations, and BiCGStab convergence in QuantLib, plus a C++17 FX Arbitrage Detector modeling real bid/ask spreads and fees.',
+      },
+      {
+        title: 'Low-Latency C++20 & Execution Engines',
+        detail:
+          'Continuous Double Auction (CDA) order matching engine, lock-free SPSC ring buffers, cache-line alignment (alignas(64)), atomic memory models, and AVX2 SIMD entropy pipelines.',
+      },
+      {
+        title: 'FinTech & High-Concurrency Backend Infra',
+        detail:
+          'Distributed race-condition mitigation (Redis locks, RabbitMQ, MySQL optimistic concurrency) alongside payments/finance systems (DhvaniPay offline CBDC micro-POS & RupeeWrapped).',
+      },
     ],
     highlights: [
-      { value: '[00+]', label: '[Highlight Metric 1]' },
-      { value: '[0.00]', label: '[Highlight Metric 2]' },
-      { value: '[00]', label: '[Highlight Metric 3]' },
+      {
+        value: 'QuantLib',
+        label: 'Open-Source C++',
+        detail: 'Accepted PRs (#3036, #3056+) across pricing engines & numerical solvers',
+      },
+      {
+        value: '56.5%',
+        label: 'Fewer Evaluations',
+        detail: 'Context-sensitive worklist speedup built at IIT Bombay (full precision parity)',
+      },
+      {
+        value: '60.4%',
+        label: 'Cost Reduction',
+        detail: 'Accepted SoCTA optimization paper (99.81% recovery across 384 nodes)',
+      },
+      // Alternative swap for Stat #3:
+      // { value: '8.43 / 10', label: 'CGPA @ VNIT Nagpur', detail: '3rd-year B.Tech in Computer Science & Engineering' },
+      // { value: 'Finalist', label: 'Meta × Scaler', detail: 'Hackathon Finalist' },
     ],
   },
 };

@@ -1,8 +1,8 @@
 export const siteConfig = {
   brand: {
-    mark: 'YN', // Replace with your initials or short monogram
-    name: '[Your Name]',
-    handle: '@your-handle',
+    mark: 'RP',
+    name: 'Raj Patil',
+    handle: '@RAJ-A58',
   },
   navLinks: [
     { id: 'hero', index: '01', label: 'Intro', ready: true },
